@@ -1,0 +1,35 @@
+ESCLARECIMENTO SOBRE DUPLO LICENCIAMENTO E LICENCIAMENTO CORPORATIVO — ACL Auditor
+Versão 2026.12.1.0, 1 de dezembro de 2026
+
+Autor e Desenvolvedor: Fernando Nillsson Cidade
+E-mail Institucional: linceu_lighthouse@outlook.com
+Repositório Oficial: https://github.com/fernandoncidade/ACL_Auditor_cpp
+
+--------------------------------------------------------------------------------
+
+1. DUPLO LICENCIAMENTO E TRANSPARÊNCIA DE CÓDIGO-FONTE:
+O código-fonte deste projeto é disponibilizado publicamente no GitHub sob a Licença GNU Affero General Public License v3.0 apenas (GNU AGPL-3.0-only). Qualquer pessoa ou organização possui liberdade para inspecionar, auditar, compilar, modificar e redistribuir trabalhos derivados a partir do código-fonte, cumprindo integralmente as condições copyleft da GNU AGPL-3.0-only.
+
+O canal comercial pago oficial da Microsoft Store rege-se exclusivamente pelo Contrato de Licença de Usuário Final (EULA) do ACL Auditor — que concentra integralmente as disposições contratuais, garantias, validade técnica de 12 (doze) meses (Lei nº 9.609/1998, Arts. 7º e 8º), restrições de uso autorizado e regime de responsabilidade civil, substituindo o SALT da Microsoft Store nos termos da Seção 4.i do ADA e preservando expressamente os direitos da GNU LGPLv3 Seção 4 para as bibliotecas Qt 6.12.0 vinculadas dinamicamente.
+
+2. EDIÇÃO OFICIAL DA MICROSOFT STORE:
+Para conveniência de implantação empresarial, instalação simplificada e integridade verificada por assinatura digital, o autor disponibiliza a edição comercial oficial pronta para uso na Microsoft Store:
+https://apps.microsoft.com/detail/9NX5XZLL8WXW
+
+3. POLÍTICA DE SUPORTE TÉCNICO E MANUTENÇÃO:
+O desenvolvimento e a manutenção deste projeto são realizados pelo autor como iniciativa técnica independente em C++23 e Qt 6.12.0. Por essa razão:
+a) O suporte técnico prestado pelo autor (pessoa física) realiza-se EXCLUSIVAMENTE por correio eletrônico (e-mail: linceu_lighthouse@outlook.com);
+b) O atendimento ocorre em regime de melhores esforços (best-effort), conforme a disponibilidade do autor, durante o prazo de validade técnica de 12 (doze) meses da versão comercializada;
+c) Não há prestação de suporte telefônico, plantão 24/7 ou acesso remoto a servidores e estações de trabalho de usuários ou clientes;
+d) Relatos de bugs, dúvidas de compilação e sugestões da edição aberta podem ser submetidos nas abas Issues e Discussions do repositório no GitHub.
+
+4. HOMOLOGAÇÕES CORPORATIVAS E LICENCIAMENTO COMERCIAL SOB MEDIDA (B2B):
+Para organizações corporativas que necessitem de:
+- Contratos empresariais paritários sob medida (Código Civil, Art. 421-A) para ambientes Windows Server / Active Directory;
+- Acordos comerciais específicos ou exceções comerciais aos termos copyleft da licença GNU AGPL-3.0-only para distribuições fechadas ou incorporação em produtos proprietários;
+- Esclarecimentos formais de conformidade, cadeia de dependências ou suporte empresarial negociado;
+
+Entre em contato diretamente através do e-mail:
+linceu_lighthouse@outlook.com
+
+Brasil, Paraná, São José dos Pinhais, 1 de dezembro de 2026.

@@ -1,0 +1,35 @@
+DUAL-LICENSING AND CORPORATE LICENSING CLARIFICATION — ACL Auditor
+Version 2026.12.1.0, December 1, 2026
+
+Author & Developer: Fernando Nillsson Cidade
+Contact Email: linceu_lighthouse@outlook.com
+Official Repository: https://github.com/fernandoncidade/ACL_Auditor_cpp
+
+--------------------------------------------------------------------------------
+
+1. DUAL-LICENSING MODEL AND OPEN-SOURCE TRANSPARENCY:
+The application source code of this project is publicly available on GitHub under the GNU Affero General Public License v3.0 only (GNU AGPL-3.0-only). Any individual or organization is free to inspect, audit, compile, modify, and distribute derived works from source in strict compliance with the copyleft obligations of GNU AGPL-3.0-only.
+
+The official paid commercial channel on the Microsoft Store is governed exclusively by the ACL Auditor End-User License Agreement (EULA), which consolidates all licensing terms, authorized-target requirements, the 12-month technical validity period (Brazilian Law No. 9,609/1998, Arts. 7–8), and liability rules, superseding Microsoft SALT under ADA Section 4.i and expressly preserving GNU LGPLv3 Section 4 rights for the dynamically linked Qt 6.12.0 libraries.
+
+2. OFFICIAL MICROSOFT STORE EDITION:
+For streamlined enterprise deployment, simplified installation, and verified digital signature integrity, the author distributes the official turnkey commercial edition on the Microsoft Store:
+https://apps.microsoft.com/detail/9NX5XZLL8WXW
+
+3. TECHNICAL SUPPORT & MAINTENANCE POLICY:
+This project is developed and maintained by the author as an independent software engineering initiative in C++23 and Qt 6.12.0. Consequently:
+a) Developer technical support (individual maintainer) is delivered EXCLUSIVELY via email (linceu_lighthouse@outlook.com);
+b) Inquiries are handled on a best-effort basis according to the author's availability throughout the 12-month technical validity period of the commercialized release;
+c) Telephone support, 24/7 on-call coverage, and remote desktop access to client servers or workstations are NOT provided;
+d) Bug reports, compilation questions, and open-source feedback can also be opened via GitHub Issues and Discussions.
+
+4. ENTERPRISE ONBOARDING & CUSTOM COMMERCIAL LICENSING (B2B):
+For corporate organizations requiring:
+- Tailored parity B2B commercial agreements (Brazilian Civil Code Art. 421-A) for Windows Server / Active Directory deployments;
+- Custom commercial licensing exceptions to GNU AGPL-3.0-only copyleft obligations for closed proprietary distributions or internal OEM integration;
+- Formal compliance documentation or negotiated enterprise support engagements;
+
+Please contact the author directly at:
+linceu_lighthouse@outlook.com
+
+Brazil, Paraná, São José dos Pinhais, December 1, 2026.

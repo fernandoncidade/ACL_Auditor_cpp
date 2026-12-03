@@ -1,0 +1,65 @@
+LICENÇA DE USO DE USUÁRIO FINAL (EULA) — ACL Auditor
+Versão 2026.12.1.0, 1 de dezembro de 2026
+
+Copyright (c) 2025-2026 Fernando Nillsson Cidade. Todos os direitos reservados.
+
+AVISO DE ESCLARECIMENTO DE LICENCIAMENTO E SUBSTITUIÇÃO DO SALT:
+Os termos deste Contrato de Licença de Usuário Final (EULA) aplicam-se EXCLUSIVAMENTE ao pacote binário oficial pré-compilado, empacotado e assinado digitalmente distribuído pelo autor na Microsoft Store ou em contratos comerciais diretos. Em conformidade com a Seção 4.i do Microsoft Store App Developer Agreement (ADA), este EULA substitui integralmente os Termos Padrão de Licença de Aplicativo da Microsoft Store (SALT).
+
+O código-fonte do aplicativo é disponibilizado publicamente no repositório GitHub sob a licença GNU Affero General Public License v3.0 apenas (GNU AGPL-3.0-only). A documentação técnica (docs/), manuais, história do projeto, textos institucionais reservados e identidade visual permanecem sob direitos autorais exclusivos do autor nos termos da Lei nº 9.610/1998 e da Seção 7(e) da GNU AGPLv3 (preservadas as versões pretéritas já publicadas no histórico Git sob os termos então vigentes, conforme Seção 2 da AGPLv3).
+
+Ao instalar, baixar, copiar, acessar ou utilizar o pacote oficial da Microsoft Store do ACL Auditor, você concorda integralmente com os termos desta Licença ("Licença" ou "EULA"). Caso não concorde, não instale nem utilize o executável oficial.
+
+TERMOS E CONDIÇÕES PARA USO, INSTALAÇÃO E EXECUÇÃO:
+
+1. DEFINIÇÕES
+   "Licenciador" refere-se a Fernando Nillsson Cidade, titular dos direitos autorais e de propriedade intelectual do Software.
+   "Software" refere-se ao programa de computador ACL Auditor em código executável binário compilado para Windows (x64), abrangendo o aplicativo gráfico (ACLAuditor.exe), a ferramenta de linha de comando (acl-auditor-cli.exe), arquivos de apoio, ícones e documentação associada.
+   "Licenciado", "Usuário" ou "você" refere-se à pessoa física ou jurídica que adquiriu a licença do Software pela Microsoft Store ou canal comercial oficial autorizado.
+
+2. CONCESSÃO DE LICENÇA E USO AUTORIZADO EM SISTEMAS PRÓPRIOS
+   a) Sujeito aos termos desta Licença e às políticas da Microsoft Store, o Licenciador concede ao Licenciado uma licença pessoal, não exclusiva, intransferível e revogável para instalar e executar o Software em dispositivos Microsoft Windows compatíveis, para inspeção, auditoria de segurança, mapeamento visual de permissões NTFS, explicação de acesso efetivo e avaliação de conformidade.
+   b) USO AUTORIZADO E SEGURANÇA: O Licenciado declara utilizar o ACL Auditor (interface gráfica e acl-auditor-cli) EXCLUSIVAMENTE em sistemas, estações de trabalho, servidores e compartilhamentos de sua propriedade ou para os quais detenha autorização formal expressa e documentada do respectivo titular, sendo terminantemente proibido o uso malicioso, invasivo ou para reconhecimento e varredura não autorizada de redes ou dispositivos de terceiros (Lei nº 12.737/2012, Código Penal Art. 154-A, Computer Fraud and Abuse Act — 18 U.S.C. § 1030 e Política 11.8 da Microsoft Store).
+
+3. RESTRIÇÕES DE USO E PRESERVAÇÃO DA GNU LGPLv3 (SEÇÃO 4)
+   O Licenciado não poderá:
+   a) Copiar, redistribuir comercialmente, revender, alugar, arrendar, emprestar ou sublicenciar o binário oficial do Software a terceiros sem autorização prévia por escrito do Licenciador;
+   b) PRESERVAÇÃO GNU LGPLv3 E SUBSTITUIÇÃO DO SALT: É vedada a engenharia reversa, descompilação ou desmontagem do executável oficial, EXCETO para o exercício dos direitos assegurados pela Seção 4 da GNU LGPLv3 relativamente às 5 bibliotecas Qt 6.12.0 vinculadas dinamicamente (Qt6Core, Qt6Gui, Qt6Widgets, Qt6Sql e Qt6PrintSupport) — compreendendo modificação, substituição, relinkagem e depuração estritamente necessária das modificações nessas bibliotecas, inclusive mediante extração do pacote MSIX para instalação não assinada ou recompilação a partir do código-fonte aberto no GitHub em razão do mecanismo criptográfico de integridade de pacote do Windows (uap10:PackageIntegrity) — bem como nos casos imperativos previstos em lei (Lei nº 9.609/1998, Art. 6º);
+   c) Remover, ocultar ou adulterar quaisquer avisos de direitos autorais, sinais distintivos em uso ou identificadores de autoria e licenciamento contidos no Software ou em seus documentos;
+   d) Utilizar o Software para finalidades ilícitas, violação de privacidade, varredura não autorizada de sistemas alheios ou descumprimento da legislação vigente.
+
+4. PROPRIEDADE INTELECTUAL E SINAIS DISTINTIVOS
+   O Software é licenciado, e não vendido, sendo protegido pela Lei nº 9.609/1998, pela Lei nº 9.610/1998, pela Lei nº 9.279/1996 (Art. 195 — proteção ao sinal distintivo em uso) e por tratados internacionais. O nome "ACL Auditor" e seus elementos visuais constituem sinais distintivos em uso e obras autorais reservadas de Fernando Nillsson Cidade (sem reivindicação de registro formal no INPI).
+
+5. OPERAÇÃO SOMENTE LEITURA E SCRIPTS DE REMEDIAÇÃO (.BAT / .PS1)
+   a) O Software opera arquiteturalmente em modo SOMENTE LEITURA (Read-Only) durante inspeções NTFS, consultas de acesso efetivo, auditorias de serviços (SCM) e compartilhamentos SMB, não invocando APIs de escrita para alterar permissões em disco.
+   b) SCRIPTS DE REMEDIAÇÃO: Os scripts PowerShell (.ps1) e Batch/icacls (.bat) gerados pelo módulo RemediationPlanner possuem caráter EXCLUSIVAMENTE AUXILIAR de sugestão técnica. Embora incluam comandos preliminares de backup (/save) e roteiro de reversão (/restore), sua revisão integral em ambiente de homologação/testes, a validação por profissional qualificado de TI/SecOps e a realização prévia de snapshot ou backup completo e independente antes da execução em produção constituem deveres exclusivos do Usuário.
+
+6. PRIVACIDADE, SOBERANIA LOCAL-FIRST E DIAGNÓSTICOS DE PLATAFORMA
+   a) O Software opera localmente e offline (Local-First), não abrindo conexões de rede nem transmitindo caminhos, arquivos, nomes de usuários ou SIDs auditados. A persistência local ocorre exclusivamente em %LOCALAPPDATA%\ACLAuditor. Ao auditar contas ou SIDs corporativos de terceiros ou colaboradores, o Usuário ou sua organização atua como Controlador de Dados (LGPD Art. 5º, VI / GDPR Art. 4(7)), atuando o Software apenas como ferramenta local sem acesso pelo desenvolvedor.
+   b) O aplicativo não implementa telemetria própria. Contudo, pacotes obtidos pela Microsoft Store podem estar sujeitos à coleta eventual de Error Reporting Data e App Analytics pela própria plataforma Microsoft/Windows, conforme as configurações de privacidade do sistema do Usuário e a Seção 9.b do Microsoft Store ADA.
+
+7. PRAZO DE VALIDADE TÉCNICA, ATUALIZAÇÕES E SUPORTE
+   a) Em atendimento aos Arts. 7º e 8º da Lei nº 9.609/1998, fixa-se para a presente versão comercializada o prazo de validade técnica de 12 (doze) meses a contar de sua disponibilização ou aquisição na respectiva edição.
+   b) Atualizações e correções poderão ser publicadas na Microsoft Store durante a vigência técnica da versão. O suporte técnico pelo autor é prestado exclusivamente por e-mail em regime de melhores esforços (best-effort), conforme detalhado no documento de Esclarecimento sobre Duplo Licenciamento e Licenciamento Corporativo.
+
+8. PRAZO E RESCISÃO
+   Esta Licença vigora até sua rescisão. O descumprimento grave de suas cláusulas autoriza a rescisão imediata da licença de uso do binário oficial, devendo o Licenciado cessar o uso e desinstalar o pacote oficial, sem prejuízo das medidas legais cabíveis.
+
+9. ESCOPO AUXILIAR E EXCLUSÃO DE BUILD DE TERCEIROS
+   a) O ACL Auditor é uma ferramenta técnica auxiliar de inspeção e auditoria; seus relatórios, escores e scripts sugeridos não substituem especialista certificado em segurança da informação, administrador de sistemas qualificado, perícia técnica ou controles formais de governança.
+   b) O Licenciador original não presta garantias e não se responsabiliza por forks, modificações de código ou compilações não oficiais geradas ou distribuídas por terceiros sob a GNU AGPL-3.0-only ou qualquer outra forma.
+
+10. RESPONSABILIDADE CIVIL, REGIME B2B E SALVAGUARDA CONSUMERISTA E EUROPEIA
+    a) QUEBRA DO NEXO CAUSAL: Danos decorrentes da execução de scripts .bat/.ps1 sem conferência prévia, sem testes em homologação ou sem backup independente prévio, bem como danos oriundos de uso ilícito em sistemas não autorizados ou de compilações modificadas por terceiros, rompem o nexo de causalidade (CDC Art. 14, § 3º, II; Código Civil Art. 945), não gerando dever de indenizar por parte do Licenciador original.
+    b) CONTRATOS EMPRESARIAIS (B2B): Nas contratações empresariais paritárias (Código Civil, Art. 421-A), a responsabilidade civil contratual do Licenciador por danos diretos limita-se ao valor efetivamente pago pelo Licenciado nos 12 (doze) meses anteriores ao evento, ressalvadas as hipóteses de dolo ou culpa grave.
+    c) SALVAGUARDA IMPERATIVA PARA CONSUMIDORES E NORMAS DE PRODUTO: Nenhuma disposição desta Licença exclui, restringe ou limita garantias legais, direito de arrependimento ou responsabilidades irrenunciáveis previstas no Código de Defesa do Consumidor brasileiro (Lei nº 8.078/1990 — incluindo Arts. 24, 25, 26 II, 49 e 51 I/IV), no Código Civil (Art. 424), na Diretiva (UE) 2019/770, na Diretiva 2011/83/UE, na Diretiva (UE) 2024/2853 (Art. 15), no UK Consumer Rights Act 2015 ou em qualquer outra legislação imperativa aplicável no país de aquisição.
+
+11. RESTRIÇÕES DE EXPORTAÇÃO E LEIS DE TECNOLOGIA
+    O Software pode estar sujeito a controles e regulamentos aplicáveis de exportação e transferência de tecnologia. Você concorda em cumprir todas as normas e sanções aplicáveis à utilização do Software em sua jurisdição.
+
+12. LEGISLAÇÃO APLICÁVEL E DISPOSIÇÕES GERAIS
+    a) Para aquisições realizadas nos Estados Unidos ou Canadá, aplicam-se as leis do estado ou província de residência do Licenciado, observadas as normas federais imperativas.
+    b) Para aquisições realizadas no Brasil, aplicam-se as leis da República Federativa do Brasil.
+    c) Para aquisições em outros países, aplicam-se as normas imperativas locais pertinentes.
+    d) Esta Licença, em conjunto com a Política de Privacidade e o documento "Esclarecimento sobre Duplo Licenciamento e Licenciamento Corporativo", constitui o entendimento integral aplicável à distribuição oficial na Microsoft Store.

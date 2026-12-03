@@ -1,0 +1,65 @@
+END-USER LICENSE AGREEMENT (EULA) — ACL Auditor
+Version 2026.12.1.0, December 1, 2026
+
+Copyright (c) 2025-2026 Fernando Nillsson Cidade. All rights reserved.
+
+LICENSING CLARIFICATION & REPLACEMENT OF MICROSOFT SALT:
+The terms of this End-User License Agreement (EULA) apply EXCLUSIVELY to the official pre-compiled, packaged, and digitally signed binary distributed by the author on the Microsoft Store or under direct commercial agreements. In accordance with Section 4.i of the Microsoft Store App Developer Agreement (ADA), this EULA supersedes and replaces the Microsoft Standard Application License Terms (SALT).
+
+The application source code is publicly available on GitHub under the GNU Affero General Public License v3.0 only (GNU AGPL-3.0-only). Technical documentation (docs/), manuals, project history, reserved institutional texts, and visual identity remain under the author's exclusive copyright pursuant to Brazilian Law No. 9,610/1998 and GNU AGPLv3 Section 7(e) (preserving prior commits already published in Git history under the terms then granted under AGPLv3 Section 2).
+
+By installing, downloading, copying, accessing, or using the official Microsoft Store release of ACL Auditor, you agree to be bound by this License ("License" or "EULA"). If you do not agree, do not install or use the official binary.
+
+TERMS AND CONDITIONS FOR USE, INSTALLATION, AND EXECUTION:
+
+1. DEFINITIONS
+   "Licensor" refers to Fernando Nillsson Cidade, owner of the copyright and intellectual property rights in the Software.
+   "Software" refers to the ACL Auditor binary software compiled for Windows (x64), encompassing the graphical application (ACLAuditor.exe), the command-line utility (acl-auditor-cli.exe), support assets, icons, and associated documentation.
+   "Licensee", "User", or "you" refers to the individual or legal entity that acquired a license for the Software via the Microsoft Store or an authorized commercial distribution channel.
+
+2. LICENSE GRANT AND AUTHORIZED TARGET SYSTEMS ONLY
+   a) Subject to this License and Microsoft Store policies, the Licensor grants the Licensee a personal, non-exclusive, non-transferable, and revocable license to install and run the Software on compatible Microsoft Windows devices for security inspection, auditing, visual NTFS permission mapping, effective access explanation, and compliance assessment.
+   b) AUTHORIZED USE AND SECURITY: The Licensee declares that ACL Auditor (both GUI and acl-auditor-cli) will be used EXCLUSIVELY on systems, workstations, servers, and shares owned by the Licensee or for which the Licensee holds formal express documented authorization from the system owner. Malicious, invasive, or unauthorized scanning or reconnaissance of third-party networks or devices is strictly prohibited (Brazilian Law No. 12,737/2012 / Penal Code Art. 154-A, U.S. Computer Fraud and Abuse Act — 18 U.S.C. § 1030, and Microsoft Store Policy 11.8).
+
+3. RESTRICTIONS ON USE & GNU LGPLv3 SECTION 4 PRESERVATION
+   The Licensee may not:
+   a) Copy, commercially redistribute, resell, rent, lease, lend, or sublicense the official Software binary to third parties without prior written consent from the Licensor;
+   b) GNU LGPLv3 PRESERVATION AND SALT REPLACEMENT: Reverse engineering, decompilation, or disassembly of the official executable is prohibited, EXCEPT to exercise the rights guaranteed under Section 4 of the GNU LGPLv3 with respect to the 5 dynamically linked Qt 6.12.0 libraries (Qt6Core, Qt6Gui, Qt6Widgets, Qt6Sql, and Qt6PrintSupport) — namely modification, replacement, relinking, and reverse engineering strictly necessary for debugging modifications to those libraries, including by extracting the MSIX package for unsigned installation or recompiling from the open-source GitHub repository due to Windows package integrity enforcement (uap10:PackageIntegrity) — and where mandatorily permitted by applicable law (Brazilian Law No. 9,609/1998, Art. 6);
+   c) Remove, obscure, or alter any copyright notices, distinctive signs in use, or authorship/licensing identifiers contained in the Software or its accompanying documentation;
+   d) Use the Software for unlawful purposes, privacy violations, unauthorized scanning of third-party systems, or any activity violating applicable laws and regulations.
+
+4. INTELLECTUAL PROPERTY AND DISTINCTIVE SIGNS
+   The Software is licensed, not sold, and is protected under Brazilian Laws No. 9,609/1998 and No. 9,610/1998, Brazilian Industrial Property Law No. 9,279/1996 (Art. 195 — protection of distinctive signs in use), and international intellectual property treaties. The name "ACL Auditor" and its visual assets constitute distinctive signs in use and reserved copyrighted works of Fernando Nillsson Cidade (no formal INPI trademark registration is claimed).
+
+5. READ-ONLY OPERATION AND REMEDIATION SCRIPTS (.BAT / .PS1)
+   a) The Software is architected to operate strictly in READ-ONLY mode during NTFS inspections, effective access evaluations, Windows service (SCM) audits, and SMB share audits, invoking no filesystem ACL write APIs.
+   b) REMEDIATION SCRIPTS: PowerShell (.ps1) and Batch/icacls (.bat) scripts generated by RemediationPlanner serve EXCLUSIVELY AS AUXILIARY TECHNICAL SUGGESTIONS. Although generated scripts include preliminary backup commands (/save) and rollback scripts (/restore), full review in a staging/test environment, validation by a qualified IT/SecOps professional, and creation of an independent complete snapshot/backup prior to production execution remain the sole duties of the User.
+
+6. DATA PRIVACY, LOCAL-FIRST SOVEREIGNTY, AND PLATFORM DIAGNOSTICS
+   a) The Software operates 100% locally and offline (Local-First), opening no network sockets and transmitting no audited paths, files, account names, or SIDs. Local persistence occurs exclusively inside %LOCALAPPDATA%\ACLAuditor. When auditing third-party or employee corporate accounts and SIDs, the User or customer organization acts as the Data Controller (GDPR Art. 4(7) / LGPD Art. 5, VI), while the Software functions solely as a local tool with zero developer access.
+   b) The application implements zero proprietary telemetry. However, packages distributed via the Microsoft Store may be subject to optional Microsoft/Windows platform Error Reporting Data and App Analytics subject to the User's Windows privacy settings and Section 9.b of the Microsoft Store ADA.
+
+7. TECHNICAL VALIDITY PERIOD, UPDATES, AND TECHNICAL SUPPORT
+   a) Pursuant to Articles 7 and 8 of Brazilian Law No. 9,609/1998, this commercialized software version carries a technical validity period of 12 (twelve) months from release or acquisition of the respective edition.
+   b) Updates and patches may be made available through the Microsoft Store during the technical validity period. Developer technical support is provided strictly via email on a best-effort basis, as outlined in the Dual-Licensing and Corporate Licensing Clarification document.
+
+8. TERM AND TERMINATION
+   This License remains effective until terminated. Any material breach of its terms authorizes immediate termination of the license to the official binary, requiring the Licensee to cease use and uninstall the official package, without prejudice to legal remedies.
+
+9. AUXILIARY SCOPE AND EXCLUSION OF THIRD-PARTY BUILDS
+   a) ACL Auditor is strictly an auxiliary inspection and auditing utility; its reports, risk scores, and suggested scripts do not replace certified information security specialists, qualified system administrators, forensic experts, or formal organizational governance controls.
+   b) The original Licensor provides no warranties and assumes no liability for third-party forks, modified codebases, or unofficial builds compiled or distributed by others under GNU AGPL-3.0-only or otherwise.
+
+10. LIMITATION OF LIABILITY, B2B REGIME, AND MANDATORY CONSUMER / EU SAFEGUARDS
+    a) CAUSAL LINK BREAK: Damages resulting from executing .bat/.ps1 scripts without prior human review, staging tests, or independent backup, as well as damages arising from unlawful scanning on unauthorized systems or third-party modified builds, break the chain of causation (Brazilian CDC Art. 14 § 3 II; Civil Code Art. 945) and incur no liability for the original Licensor.
+    b) B2B CORPORATE AGREEMENTS: In negotiated parity business-to-business (B2B) agreements (Brazilian Civil Code Art. 421-A), the Licensor's contractual liability for direct damages is limited to the fees actually paid under the contract in the preceding 12 (twelve) months, excluding willful misconduct or gross negligence.
+    c) MANDATORY CONSUMER & PRODUCT LIABILITY SAFEGUARD: Nothing in this License excludes, restricts, or limits non-waivable statutory warranties, withdrawal rights, or mandatory strict liability provided under the Brazilian Consumer Protection Code (CDC — Law No. 8,078/1990, including Arts. 24, 25, 26 II, 49, and 51 I/IV), Brazilian Civil Code (Art. 424), EU Directive (EU) 2019/770, EU Directive 2011/83/EU, EU Product Liability Directive (EU) 2024/2853 (Art. 15), UK Consumer Rights Act 2015, or any other mandatory local law in the country of acquisition.
+
+11. EXPORT RESTRICTIONS AND TECHNOLOGY LAWS
+    The Software may be subject to applicable export control and technology transfer regulations. You agree to comply with all applicable export laws and sanctions in your jurisdiction.
+
+12. APPLICABLE LAW AND GENERAL PROVISIONS
+    a) For acquisitions in the United States or Canada, the laws of the state or province where you reside govern these terms, subject to mandatory federal laws.
+    b) For acquisitions in Brazil, the laws of the Federative Republic of Brazil govern these terms.
+    c) For acquisitions in any other country, mandatory local laws apply as required by law.
+    d) This License, together with the Privacy Policy and the "Dual-Licensing and Corporate Licensing Clarification" document, constitutes the entire agreement governing the official Microsoft Store release.
